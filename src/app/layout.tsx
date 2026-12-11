@@ -10,6 +10,9 @@ export const metadata: Metadata = {
   description: "Bisly Nigeria Limited - A premium technology consulting firm specializing in digital transformation, software development, and ICT infrastructure.",
   keywords: ["Technology Consulting", "Software Development", "ERP Systems", "Cybersecurity", "ICT Infrastructure", "Nigeria Tech", "Digital Transformation"],
   authors: [{ name: "Bisly Nigeria Limited" }],
+  verification: {
+    google: "I6aB6FcFC4NP6T-GUTAp6LWXkPiPJNVGOkUtOrN3VK8",
+  },
   openGraph: {
     title: "Bisly Nigeria Limited | Innovative Tech Solutions",
     description: "Empowering businesses through digital transformation, software development, and robust ICT infrastructure.",
